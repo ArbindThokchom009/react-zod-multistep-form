@@ -1,13 +1,11 @@
-
-import FirstField from './components/FirstField'
+import MultiStepForm from "./components/MultiStepForm"
 
 function App() {
   
 
   return (
     <>
-    <FirstField />
-      
+    <MultiStepForm/>
     </>
   )
 }
